@@ -1,5 +1,5 @@
 {
-  "name": "Dev container LangProject",
+  "name": "Dev container Todo app prototype",
   
   "build": {
     "dockerfile": "Dockerfile",
@@ -12,7 +12,7 @@
   },
   "shutdownAction": "stopContainer",
   "runArgs": [
-    "--name", "DevContainer_LangProjectCore",
+    "--name", "DevContainer_ToDoAppPrototype",
     "--cap-add=NET_ADMIN",
     "--cap-add=NET_RAW"
   ],
